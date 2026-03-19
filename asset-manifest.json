@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-plant-app/static/css/main.628634f0.css",
+    "main.js": "/my-plant-app/static/js/main.f9768f0c.js",
+    "static/js/453.77390f85.chunk.js": "/my-plant-app/static/js/453.77390f85.chunk.js",
+    "index.html": "/my-plant-app/index.html",
+    "main.628634f0.css.map": "/my-plant-app/static/css/main.628634f0.css.map",
+    "main.f9768f0c.js.map": "/my-plant-app/static/js/main.f9768f0c.js.map",
+    "453.77390f85.chunk.js.map": "/my-plant-app/static/js/453.77390f85.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.628634f0.css",
+    "static/js/main.f9768f0c.js"
+  ]
+}
